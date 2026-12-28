@@ -1,8 +1,12 @@
-def minMaxAverageList(numbers):
-    numbers.sort()
-    average = sum(numbers) / len(numbers)
+def summarize(numbers):
+    if not numbers:
+        return None
+
     return {
-        'min': numbers[0],
-        'max': numbers[-1],
-        'average': average
-    }git init
+        'min': min(numbers),
+        'max': max(numbers),
+        'average': sum(numbers) / len(numbers),
+    }
+
+print(summarize([3, 8, 1, 10]))
+print(summarize([]))
